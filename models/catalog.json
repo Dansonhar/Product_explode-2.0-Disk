@@ -4,7 +4,7 @@
     "name": "Feeder",
     "photo": "144637",
     "facts": [
-      "CAD section 150 \u00d7 183 mm; cover rails, open bar pack",
+      "CAD section 150 × 183 mm; cover rails, open bar pack",
       "1970 mm overall incl. terminals (supplier CAD)",
       "3P4W+50%: four bars plus half-size earth"
     ],
@@ -15,31 +15,9 @@
         "file": "feeder.glb",
         "blend": "feeder.blend",
         "photo": "144637.jpg",
-        "render": "feeder.png"
-      },
-      {
-        "key": "standard",
-        "label": "3000 mm standard length",
-        "file": "feeder-standard.glb",
-        "blend": "feeder-standard.blend",
-        "photo": "144637.jpg",
-        "render": "feeder-standard.png"
-      },
-      {
-        "key": "double-pack",
-        "label": "Double pack \u00b7 L1-2",
-        "file": "feeder-double-pack.glb",
-        "blend": "feeder-double-pack.blend",
-        "photo": "144709.jpg",
-        "render": "feeder-double-pack.png"
-      },
-      {
-        "key": "triple-pack",
-        "label": "Triple pack \u00b7 L1-3",
-        "file": "feeder-triple-pack.glb",
-        "blend": "feeder-triple-pack.blend",
-        "photo": "144709.jpg",
-        "render": "feeder-triple-pack.png"
+        "render": "feeder.png",
+        "revision": "de101f528275",
+        "factoryOnly": true
       }
     ],
     "cad": {
@@ -50,8 +28,8 @@
       ],
       "key": [
         {
-          "label": "Section W \u00d7 H",
-          "value": "150 \u00d7 183 mm"
+          "label": "Section W × H",
+          "value": "150 × 183 mm"
         },
         {
           "label": "Conductor height",
@@ -59,11 +37,11 @@
         },
         {
           "label": "Bar pack",
-          "value": "38 mm \u00b7 3P4W+50%"
+          "value": "38 mm · 3P4W+50%"
         },
         {
           "label": "Terminal projection",
-          "value": "\u2248 95 mm each end"
+          "value": "≈ 95 mm each end"
         }
       ],
       "source": "From LINKK's factory 3D files (RD Assembly folder, 1 Jul 2026)"
@@ -74,73 +52,30 @@
     "name": "Plug-In Busduct",
     "photo": "144637",
     "facts": [
-      "1170 mm overall (supplier CAD)",
-      "Enclosed side walls; one 160 mm outlet window",
-      "Catalogue: 3000 mm standard; 900 mm minimum"
+      "Original factory assembly from PIF.STEP",
+      "47 selectable factory parts",
+      "Assembled dimensions preserved; separation directions are illustrative"
     ],
     "variants": [
       {
         "key": "",
-        "label": "Reference assembly",
+        "label": "Factory STEP assembly",
         "file": "plug-in-feeder.glb",
         "blend": "plug-in-feeder.blend",
         "photo": "144637.jpg",
-        "render": "plug-in-feeder.png"
-      },
-      {
-        "key": "double-pack",
-        "label": "Double pack \u00b7 L1-2",
-        "file": "plug-in-feeder-double-pack.glb",
-        "blend": "plug-in-feeder-double-pack.blend",
-        "photo": "144709.jpg",
-        "render": "plug-in-feeder-double-pack.png"
-      },
-      {
-        "key": "triple-pack",
-        "label": "Triple pack \u00b7 L1-3",
-        "file": "plug-in-feeder-triple-pack.glb",
-        "blend": "plug-in-feeder-triple-pack.blend",
-        "photo": "144709.jpg",
-        "render": "plug-in-feeder-triple-pack.png"
-      },
-      {
-        "key": "standard-front",
-        "label": "3000 mm \u00b7 four front outlets",
-        "file": "plug-in-feeder-standard-front.glb",
-        "blend": "plug-in-feeder-standard-front.blend",
-        "photo": "ppt-standard.jpg",
-        "render": "plug-in-feeder-standard-front.png"
-      },
-      {
-        "key": "standard-both",
-        "label": "3000 mm \u00b7 eight front / back outlets",
-        "file": "plug-in-feeder-standard-both.glb",
-        "blend": "plug-in-feeder-standard-both.blend",
-        "photo": "ppt-standard.jpg",
-        "render": "plug-in-feeder-standard-both.png"
+        "render": "plug-in-feeder.png",
+        "revision": "bb19ff759cb8",
+        "factoryOnly": true
       }
     ],
     "cad": {
       "size": [
-        1170,
-        184,
-        152
+        1570.4,
+        184.3,
+        150.0
       ],
-      "key": [
-        {
-          "label": "Section W \u00d7 H",
-          "value": "152 \u00d7 184 mm"
-        },
-        {
-          "label": "Outlet window",
-          "value": "160 mm, centred"
-        },
-        {
-          "label": "Enclosure side walls",
-          "value": "100 mm apart"
-        }
-      ],
-      "source": "From LINKK's factory 3D files (RD Assembly folder, 1 Jul 2026)"
+      "key": [],
+      "source": "LINKK supplied PIF.STEP; assembled file extents, not a rating specification"
     }
   },
   {
@@ -149,7 +84,7 @@
     "photo": "145020",
     "facts": [
       "Horizontal L profile",
-      "370 \u00d7 370 mm overall (supplier CAD)",
+      "370 × 370 mm overall (supplier CAD)",
       "200 mm legs from bend centre to cover end"
     ],
     "variants": [
@@ -159,7 +94,9 @@
         "file": "edgewise-elbow.glb",
         "blend": "edgewise-elbow.blend",
         "photo": "145020.jpg",
-        "render": "edgewise-elbow.png"
+        "render": "edgewise-elbow.png",
+        "revision": "c7a3b86fecb0",
+        "factoryOnly": true
       }
     ],
     "cad": {
@@ -174,8 +111,8 @@
           "value": "200 mm"
         },
         {
-          "label": "Section W \u00d7 H",
-          "value": "150 \u00d7 183 mm"
+          "label": "Section W × H",
+          "value": "150 × 183 mm"
         }
       ],
       "source": "From LINKK's factory 3D files (RD Assembly folder, 1 Jul 2026)"
@@ -196,7 +133,9 @@
         "file": "edgewise-offset.glb",
         "blend": "edgewise-offset.blend",
         "photo": "145053.jpg",
-        "render": "edgewise-offset.png"
+        "render": "edgewise-offset.png",
+        "revision": "290bcec97a7b",
+        "factoryOnly": true
       }
     ],
     "cad": {
@@ -223,7 +162,7 @@
     "name": "Edgewise Tee",
     "photo": "145024",
     "facts": [
-      "Horizontal T branch; 759 \u00d7 658 mm overall",
+      "Horizontal T branch; 759 × 658 mm overall",
       "Raised junction housing 260 mm over rails",
       "Measured from supplier CAD"
     ],
@@ -234,7 +173,9 @@
         "file": "edgewise-tee.glb",
         "blend": "edgewise-tee.blend",
         "photo": "145024.jpg",
-        "render": "edgewise-tee.png"
+        "render": "edgewise-tee.png",
+        "revision": "5ad131f4468b",
+        "factoryOnly": true
       }
     ],
     "cad": {
@@ -270,7 +211,7 @@
     "photo": "144835",
     "facts": [
       "Vertical L profile",
-      "467 \u00d7 467 mm overall (supplier CAD)"
+      "467 × 467 mm overall (supplier CAD)"
     ],
     "variants": [
       {
@@ -279,7 +220,9 @@
         "file": "flatwise-elbow.glb",
         "blend": "flatwise-elbow.blend",
         "photo": "144835.jpg",
-        "render": "flatwise-elbow.png"
+        "render": "flatwise-elbow.png",
+        "revision": "6c0411e18e68",
+        "factoryOnly": true
       }
     ],
     "cad": {
@@ -294,8 +237,8 @@
           "value": "280 mm"
         },
         {
-          "label": "Section W \u00d7 H",
-          "value": "150 \u00d7 183 mm"
+          "label": "Section W × H",
+          "value": "150 × 183 mm"
         }
       ],
       "source": "From LINKK's factory 3D files (RD Assembly folder, 1 Jul 2026)"
@@ -316,7 +259,9 @@
         "file": "flatwise-offset.glb",
         "blend": "flatwise-offset.blend",
         "photo": "144845.jpg",
-        "render": "flatwise-offset.png"
+        "render": "flatwise-offset.png",
+        "revision": "91c7b4b00f4b",
+        "factoryOnly": true
       }
     ],
     "cad": {
@@ -344,7 +289,7 @@
     "photo": "144849",
     "facts": [
       "Vertical T branch",
-      "750 \u00d7 467 mm overall (supplier CAD)"
+      "750 × 467 mm overall (supplier CAD)"
     ],
     "variants": [
       {
@@ -353,7 +298,9 @@
         "file": "flatwise-tee.glb",
         "blend": "flatwise-tee.blend",
         "photo": "144849.jpg",
-        "render": "flatwise-tee.png"
+        "render": "flatwise-tee.png",
+        "revision": "3270d8765035",
+        "factoryOnly": true
       }
     ],
     "cad": {
@@ -380,7 +327,7 @@
     "name": "Flange End",
     "photo": "144740",
     "facts": [
-      "353 \u00d7 213 mm mounting flange",
+      "353 × 213 mm mounting flange",
       "Lugs fanned to ~80 mm pitch; earth L lug",
       "Measured from supplier CAD"
     ],
@@ -391,7 +338,9 @@
         "file": "flange-end.glb",
         "blend": "flange-end.blend",
         "photo": "144740.jpg",
-        "render": "flange-end.png"
+        "render": "flange-end.png",
+        "revision": "2cd0eab7e7c2",
+        "factoryOnly": true
       }
     ],
     "cad": {
@@ -403,7 +352,7 @@
       "key": [
         {
           "label": "Mounting flange",
-          "value": "353 \u00d7 213 mm"
+          "value": "353 × 213 mm"
         },
         {
           "label": "Duct above flange",
@@ -411,7 +360,7 @@
         },
         {
           "label": "Lug pitch",
-          "value": "\u2248 80 mm"
+          "value": "≈ 80 mm"
         }
       ],
       "source": "From LINKK's factory 3D files (RD Assembly folder, 1 Jul 2026)"
@@ -422,38 +371,91 @@
     "name": "End Feed Cable Box",
     "photo": "144825",
     "facts": [
-      "Hollow termination enclosure",
-      "Flanged neck; removable bolted panels"
+      "Original factory assembly from EFB.STEP",
+      "104 selectable factory parts",
+      "Assembled dimensions preserved; separation directions are illustrative"
     ],
     "variants": [
       {
         "key": "",
-        "label": "Reference assembly",
+        "label": "Factory STEP assembly",
         "file": "end-feed-box.glb",
         "blend": "end-feed-box.blend",
         "photo": "144825.jpg",
-        "render": "end-feed-box.png"
+        "render": "end-feed-box.png",
+        "revision": "d974289b553a",
+        "factoryOnly": true
+      },
+      {
+        "key": "frame",
+        "label": "Factory frame",
+        "file": "end-feed-box-frame.glb",
+        "blend": "end-feed-box-frame.blend",
+        "photo": "144825.jpg",
+        "render": "end-feed-box-frame.png",
+        "revision": "f6da6e95aa8e",
+        "factoryOnly": true
       }
-    ]
+    ],
+    "cad": {
+      "size": [
+        466.8,
+        793.2,
+        338.4
+      ],
+      "key": [],
+      "source": "LINKK supplied EFB.STEP; assembled file extents, not a rating specification"
+    }
   },
   {
     "slug": "end-cover",
     "name": "End Cover",
     "photo": "144940",
     "facts": [
-      "Folded cap with separate insert",
-      "156 \u00d7 175 mm cover plan; variable height"
+      "Original end-cover solid; closing plates are separate factory parts.",
+      "No fixing bodies are supplied in this STEP."
     ],
     "variants": [
       {
         "key": "",
-        "label": "Reference assembly",
+        "label": "Factory end cover (single solid)",
         "file": "end-cover.glb",
         "blend": "end-cover.blend",
         "photo": "144940.jpg",
-        "render": "end-cover.png"
+        "render": "end-cover.png",
+        "revision": "e50aaf516597",
+        "factoryOnly": true
+      },
+      {
+        "key": "plate-a",
+        "label": "Factory closing plate A",
+        "file": "end-cover-plate-a.glb",
+        "blend": "end-cover-plate-a.blend",
+        "photo": "144940.jpg",
+        "render": "end-cover-plate-a.png",
+        "revision": "bdbb62aae24b",
+        "factoryOnly": true
+      },
+      {
+        "key": "plate-b",
+        "label": "Factory closing plate B",
+        "file": "end-cover-plate-b.glb",
+        "blend": "end-cover-plate-b.blend",
+        "photo": "144940.jpg",
+        "render": "end-cover-plate-b.png",
+        "revision": "05dd1263d5df",
+        "factoryOnly": true
       }
-    ]
+    ],
+    "cad": {
+      "size": [
+        175.0,
+        110.0,
+        156.0
+      ],
+      "key": [],
+      "source": "LINKK supplied End Cover & EC Plate.STEP; assembled file extents, not a rating specification"
+    }
   },
   {
     "slug": "combination-elbow",
@@ -461,7 +463,7 @@
     "photo": "144930",
     "facts": [
       "Edgewise turn followed by flatwise rise",
-      "370 \u00d7 467 \u00d7 467 mm overall (supplier CAD)"
+      "370 × 467 × 467 mm overall (supplier CAD)"
     ],
     "variants": [
       {
@@ -470,7 +472,9 @@
         "file": "combination-elbow.glb",
         "blend": "combination-elbow.blend",
         "photo": "144930.jpg",
-        "render": "combination-elbow.png"
+        "render": "combination-elbow.png",
+        "revision": "2fa89a08426f",
+        "factoryOnly": true
       }
     ],
     "cad": {
@@ -501,7 +505,7 @@
     "name": "Reducer",
     "photo": "145120",
     "facts": [
-      "Top steps down 40 mm on a 45\u00b0 ramp; flat bottom",
+      "Top steps down 40 mm on a 45° ramp; flat bottom",
       "770 mm overall (supplier CAD)"
     ],
     "variants": [
@@ -511,7 +515,9 @@
         "file": "reducer.glb",
         "blend": "reducer.blend",
         "photo": "145120.jpg",
-        "render": "reducer.png"
+        "render": "reducer.png",
+        "revision": "1c3ae04e081a",
+        "factoryOnly": true
       }
     ],
     "cad": {
@@ -531,11 +537,11 @@
         },
         {
           "label": "Step",
-          "value": "40 mm on a 45\u00b0 ramp"
+          "value": "40 mm on a 45° ramp"
         },
         {
           "label": "Ramp position",
-          "value": "350\u2013390 mm from full end"
+          "value": "350–390 mm from full end"
         }
       ],
       "source": "From LINKK's factory 3D files (RD Assembly folder, 1 Jul 2026)"
@@ -557,7 +563,9 @@
         "file": "transposition.glb",
         "blend": "transposition.blend",
         "photo": "145038.jpg",
-        "render": "transposition.png"
+        "render": "transposition.png",
+        "revision": "6fe520c031d2",
+        "factoryOnly": true
       }
     ],
     "cad": {
@@ -589,7 +597,7 @@
     "photo": "145132",
     "facts": [
       "1197 mm overall (supplier CAD)",
-      "630 \u00d7 350 \u00d7 310 mm box with corrugated band",
+      "630 × 350 × 310 mm box with corrugated band",
       "Hidden flexible links omitted"
     ],
     "variants": [
@@ -599,7 +607,9 @@
         "file": "expansion.glb",
         "blend": "expansion.blend",
         "photo": "145132.jpg",
-        "render": "expansion.png"
+        "render": "expansion.png",
+        "revision": "6ab7efe24f5c",
+        "factoryOnly": true
       }
     ],
     "cad": {
@@ -611,7 +621,7 @@
       "key": [
         {
           "label": "Box",
-          "value": "630 \u00d7 350 \u00d7 310 mm"
+          "value": "630 × 350 × 310 mm"
         },
         {
           "label": "Corrugated band",
@@ -626,74 +636,20 @@
     "name": "Tap-Off Unit",
     "photo": "144450",
     "facts": [
-      "External handle; hollow body and overhanging lid",
-      "Plug-in fingers, earth clips and clamps",
-      "Double handle specified above 300 A"
+      "Original factory assembly from TOU.STEP",
+      "48 selectable factory parts",
+      "Assembled dimensions preserved; separation directions are illustrative"
     ],
     "variants": [
       {
         "key": "",
-        "label": "Reference assembly",
+        "label": "Factory STEP assembly",
         "file": "tap-off.glb",
         "blend": "tap-off.blend",
         "photo": "144450.jpg",
-        "render": "tap-off.png"
-      },
-      {
-        "key": "double-bottom",
-        "label": "Double handle \u00b7 bottom entry",
-        "file": "tap-off-double-bottom.glb",
-        "blend": "tap-off-double-bottom.blend",
-        "photo": "144450.jpg",
-        "render": "tap-off-double-bottom.png"
-      },
-      {
-        "key": "single-top",
-        "label": "Single handle \u00b7 top entry",
-        "file": "tap-off-single-top.glb",
-        "blend": "tap-off-single-top.blend",
-        "photo": "144457.jpg",
-        "render": "tap-off-single-top.png"
-      },
-      {
-        "key": "double-top",
-        "label": "Double handle \u00b7 top entry",
-        "file": "tap-off-double-top.glb",
-        "blend": "tap-off-double-top.blend",
-        "photo": "144457.jpg",
-        "render": "tap-off-double-top.png"
-      },
-      {
-        "key": "rotary-bottom",
-        "label": "Rotary \u00b7 bottom entry",
-        "file": "tap-off-rotary-bottom.glb",
-        "blend": "tap-off-rotary-bottom.blend",
-        "photo": "144515.jpg",
-        "render": "tap-off-rotary-bottom.png"
-      },
-      {
-        "key": "rotary-top",
-        "label": "Rotary \u00b7 top entry",
-        "file": "tap-off-rotary-top.glb",
-        "blend": "tap-off-rotary-top.blend",
-        "photo": "144518.jpg",
-        "render": "tap-off-rotary-top.png"
-      },
-      {
-        "key": "outlet-bottom",
-        "label": "Outlet \u00b7 bottom entry",
-        "file": "tap-off-outlet-bottom.glb",
-        "blend": "tap-off-outlet-bottom.blend",
-        "photo": "144522.jpg",
-        "render": "tap-off-outlet-bottom.png"
-      },
-      {
-        "key": "outlet-top",
-        "label": "Outlet \u00b7 top entry",
-        "file": "tap-off-outlet-top.glb",
-        "blend": "tap-off-outlet-top.blend",
-        "photo": "144525.jpg",
-        "render": "tap-off-outlet-top.png"
+        "render": "tap-off.png",
+        "revision": "ae9d560ba31b",
+        "factoryOnly": true
       },
       {
         "key": "installed",
@@ -701,196 +657,277 @@
         "file": "tap-off-installed.glb",
         "blend": "tap-off-installed.blend",
         "photo": "145253.jpg",
-        "render": "tap-off-installed.png"
-      },
-      {
-        "key": "large",
-        "label": "500\u2013800 A \u00b7 double plug-in outlet",
-        "file": "tap-off-large.glb",
-        "blend": "tap-off-large.blend",
-        "photo": "ppt-tap-off.jpg",
-        "render": "tap-off-large.png"
+        "render": "tap-off-installed.png",
+        "revision": "e068922a9e64",
+        "factoryOnly": true
       }
-    ]
+    ],
+    "cad": {
+      "size": [
+        305.6,
+        369.1,
+        478.0
+      ],
+      "key": [],
+      "source": "LINKK supplied TOU.STEP; assembled file extents, not a rating specification"
+    }
   },
   {
     "slug": "horizontal-support",
     "name": "Horizontal Support",
     "photo": "145306",
     "facts": [
-      "M10 rods; L-channel and flange clips",
-      "1500 mm support spacing"
+      "Original factory assembly from HC.STEP",
+      "4 selectable factory parts",
+      "Assembled dimensions preserved; separation directions are illustrative"
     ],
     "variants": [
       {
         "key": "",
-        "label": "Reference assembly",
+        "label": "Factory STEP assembly",
         "file": "horizontal-support.glb",
         "blend": "horizontal-support.blend",
         "photo": "145306.jpg",
-        "render": "horizontal-support.png"
+        "render": "horizontal-support.png",
+        "revision": "b8542db4ed1c",
+        "factoryOnly": true
       }
-    ]
+    ],
+    "cad": {
+      "size": [
+        37.0,
+        61.85,
+        50.0
+      ],
+      "key": [],
+      "source": "LINKK supplied HC.STEP; assembled file extents, not a rating specification"
+    }
   },
   {
     "slug": "fixed-support",
     "name": "Vertical Fixed Support",
     "photo": "145321",
     "facts": [
-      "Riser restraint and fixed bearing plates",
-      "C-channels supplied by others"
+      "Original factory assembly from Fixed Support.STEP",
+      "9 selectable factory parts",
+      "Assembled dimensions preserved; separation directions are illustrative"
     ],
     "variants": [
       {
         "key": "",
-        "label": "Reference assembly",
+        "label": "Factory STEP assembly",
         "file": "fixed-support.glb",
         "blend": "fixed-support.blend",
         "photo": "145321.jpg",
-        "render": "fixed-support.png"
-      },
-      {
-        "key": "wall",
-        "label": "Wall-mounted",
-        "file": "fixed-support-wall.glb",
-        "blend": "fixed-support-wall.blend",
-        "photo": "145321.jpg",
-        "render": "fixed-support-wall.png"
+        "render": "fixed-support.png",
+        "revision": "60d3d705ebdd",
+        "factoryOnly": true
       }
-    ]
+    ],
+    "cad": {
+      "size": [
+        270.0,
+        220.0,
+        65.0
+      ],
+      "key": [],
+      "source": "LINKK supplied Fixed Support.STEP; assembled file extents, not a rating specification"
+    }
   },
   {
     "slug": "spring-support",
     "name": "Vertical Spring Hanger",
     "photo": "145432",
     "facts": [
-      "Four helical compression springs",
-      "Guide rods, washers and bearing plates"
+      "Original factory assembly from VSH.STEP",
+      "22 selectable factory parts",
+      "Assembled dimensions preserved; separation directions are illustrative"
     ],
     "variants": [
       {
         "key": "",
-        "label": "Reference assembly",
+        "label": "Factory STEP assembly",
         "file": "spring-support.glb",
         "blend": "spring-support.blend",
         "photo": "145432.jpg",
-        "render": "spring-support.png"
-      },
-      {
-        "key": "wall",
-        "label": "Wall-mounted",
-        "file": "spring-support-wall.glb",
-        "blend": "spring-support-wall.blend",
-        "photo": "145500.jpg",
-        "render": "spring-support-wall.png"
+        "render": "spring-support.png",
+        "revision": "2cb03d8361a4",
+        "factoryOnly": true
       }
-    ]
+    ],
+    "cad": {
+      "size": [
+        270.0,
+        220.0,
+        65.0
+      ],
+      "key": [],
+      "source": "LINKK supplied VSH.STEP; assembled file extents, not a rating specification"
+    }
   },
   {
     "slug": "joint",
     "name": "Joint Assembly",
     "photo": "144436",
     "facts": [
-      "Two insulated bolt axes",
-      "Nine named component types from the drawing",
-      "Blue phase and end insulators"
+      "Original factory assembly from Joint Assembly.STEP",
+      "79 selectable factory parts",
+      "Assembled dimensions preserved; separation directions are illustrative"
     ],
     "variants": [
       {
         "key": "",
-        "label": "Reference assembly",
+        "label": "Factory STEP assembly",
         "file": "joint.glb",
         "blend": "joint.blend",
         "photo": "144436.jpg",
-        "render": "joint.png"
+        "render": "joint.png",
+        "revision": "2e3fb3a5647f",
+        "factoryOnly": true
       }
-    ]
+    ],
+    "cad": {
+      "size": [
+        1200.0,
+        370.0,
+        188.8
+      ],
+      "key": [],
+      "source": "LINKK supplied Joint Assembly.STEP; assembled file extents, not a rating specification"
+    }
   },
   {
     "slug": "wall-flange",
     "name": "Wall Flange",
     "photo": "145002",
     "facts": [
-      "Two halves; I-shaped cut-out",
-      "300 mm overall width; height varies by section"
+      "Original factory assembly from Wall Flange.STEP",
+      "2 selectable factory parts",
+      "Assembled dimensions preserved; separation directions are illustrative"
     ],
     "variants": [
       {
         "key": "",
-        "label": "Reference assembly",
+        "label": "Factory STEP assembly",
         "file": "wall-flange.glb",
         "blend": "wall-flange.blend",
         "photo": "145002.jpg",
-        "render": "wall-flange.png"
+        "render": "wall-flange.png",
+        "revision": "d9a2ded557a2",
+        "factoryOnly": true
       }
-    ]
+    ],
+    "cad": {
+      "size": [
+        300.0,
+        340.0,
+        3.0
+      ],
+      "key": [],
+      "source": "LINKK supplied Wall Flange.STEP; assembled file extents, not a rating specification"
+    }
   },
   {
     "slug": "indoor-joint",
     "name": "Indoor Joint Covers",
     "photo": "144538",
     "facts": [
-      "Top, bottom and side joint covers",
-      "Gasket interfaces",
-      "IP54\u2013IP66 drawing; IP42 omits side cover"
+      "Original factory assembly from Joint Assembly.STEP",
+      "79 selectable factory parts",
+      "Assembled dimensions preserved; separation directions are illustrative"
     ],
     "variants": [
       {
         "key": "",
-        "label": "Reference assembly",
+        "label": "Factory joint with covers",
         "file": "indoor-joint.glb",
         "blend": "indoor-joint.blend",
         "photo": "144538.jpg",
-        "render": "indoor-joint.png"
+        "render": "indoor-joint.png",
+        "revision": "d46e4c74c2ed",
+        "factoryOnly": true
+      },
+      {
+        "key": "cover",
+        "label": "Factory joint cover only",
+        "file": "indoor-joint-cover.glb",
+        "blend": "indoor-joint-cover.blend",
+        "photo": "144538.jpg",
+        "render": "indoor-joint-cover.png",
+        "revision": "ceff05186ca2",
+        "factoryOnly": true
       }
-    ]
+    ],
+    "cad": {
+      "size": [
+        1200.0,
+        370.0,
+        188.8
+      ],
+      "key": [],
+      "source": "LINKK supplied Joint Assembly.STEP; assembled file extents, not a rating specification"
+    }
   },
   {
     "slug": "outdoor-cover",
     "name": "Outdoor External Cover",
     "photo": "144553",
     "facts": [
-      "Additional exterior weather shell",
-      "Overlap at joint",
-      "Outdoor IP66 reference construction"
+      "Original factory assembly from External Cover.STEP",
+      "326 selectable factory parts",
+      "Assembled dimensions preserved; separation directions are illustrative"
     ],
     "variants": [
       {
         "key": "",
-        "label": "Reference assembly",
+        "label": "Factory STEP assembly",
         "file": "outdoor-cover.glb",
         "blend": "outdoor-cover.blend",
         "photo": "144553.jpg",
-        "render": "outdoor-cover.png"
+        "render": "outdoor-cover.png",
+        "revision": "51afe0392530",
+        "factoryOnly": true
       }
-    ]
+    ],
+    "cad": {
+      "size": [
+        2891.2,
+        622.0,
+        500.0
+      ],
+      "key": [],
+      "source": "LINKK supplied External Cover.STEP; assembled file extents, not a rating specification"
+    }
   },
   {
     "slug": "connected-system",
     "name": "Connected System Animation",
-    "photo": "145253",
+    "photo": "ppt-system",
     "facts": [
-      "Vertical plug-in riser matched to the supplied reference",
-      "Two installed tap-off units plus one guided connection demonstration",
-      "Moving pulses show distribution direction, not literal AC electron motion"
+      "Original factory assembly from Full Routing Assembly-Complete System.STEP",
+      "Factory installation groups; internal parts retain supplied positions",
+      "Assembled dimensions preserved; separation directions are illustrative"
     ],
     "variants": [
       {
         "key": "",
-        "label": "Animated plug-in application sequence",
+        "label": "Factory complete routing system",
         "file": "connected-system.glb",
         "blend": "connected-system.blend",
-        "photo": "145253.jpg",
-        "render": "connected-system.png"
-      },
-      {
-        "key": "building",
-        "label": "Complete building distribution \u00b7 slide 13",
-        "file": "connected-system-building.glb",
-        "blend": "connected-system-building.blend",
         "photo": "ppt-system.jpg",
-        "render": "connected-system-building.png"
+        "render": "connected-system.png",
+        "revision": "9cf82053e0e8",
+        "factoryOnly": true
       }
-    ]
+    ],
+    "cad": {
+      "size": [
+        18743.53,
+        8790.14,
+        12378.0
+      ],
+      "key": [],
+      "source": "LINKK supplied Full Routing Assembly-Complete System.STEP; assembled file extents, not a rating specification"
+    }
   }
 ]
