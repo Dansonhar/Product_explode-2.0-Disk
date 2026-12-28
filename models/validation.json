@@ -4,13 +4,13 @@
     "variant": "Reference assembly",
     "file": "feeder.glb",
     "components": 9,
-    "meshes": 17,
+    "meshes": 21,
     "metreBounds": [
       1.970400094985962,
       0.18299999833106995,
       0.14999999105930328
     ],
-    "bytes": 1538084
+    "bytes": 2208060
   },
   {
     "product": "Plug-In Busduct",
@@ -23,98 +23,98 @@
       0.18430000543594363,
       0.15000005066393912
     ],
-    "bytes": 1696576
+    "bytes": 1696620
   },
   {
     "product": "Edgewise Elbow",
     "variant": "Reference assembly",
     "file": "edgewise-elbow.glb",
     "components": 9,
-    "meshes": 17,
+    "meshes": 21,
     "metreBounds": [
       0.3702000007033348,
       0.18299999833106995,
       0.370200015604496
     ],
-    "bytes": 1537324
+    "bytes": 3392052
   },
   {
     "product": "Edgewise Offset",
     "variant": "Reference assembly",
     "file": "edgewise-offset.glb",
     "components": 9,
-    "meshes": 17,
+    "meshes": 22,
     "metreBounds": [
       0.5920968055725098,
       0.18340017646551132,
       0.4606306552886963
     ],
-    "bytes": 2673708
+    "bytes": 4771544
   },
   {
     "product": "Edgewise Tee",
     "variant": "Reference assembly",
     "file": "edgewise-tee.glb",
     "components": 7,
-    "meshes": 46,
+    "meshes": 58,
     "metreBounds": [
       0.7593487501144409,
       0.23310641199350357,
       0.6574999988079071
     ],
-    "bytes": 2231020
+    "bytes": 3423432
   },
   {
     "product": "Flatwise Elbow",
     "variant": "Reference assembly",
     "file": "flatwise-elbow.glb",
     "components": 9,
-    "meshes": 17,
+    "meshes": 21,
     "metreBounds": [
       0.4667000025510788,
       0.4667000025510788,
       0.15000000596046448
     ],
-    "bytes": 1067652
+    "bytes": 3826268
   },
   {
     "product": "Flatwise Offset",
     "variant": "Reference assembly",
     "file": "flatwise-offset.glb",
     "components": 9,
-    "meshes": 17,
+    "meshes": 21,
     "metreBounds": [
       0.7504000663757324,
       0.4829999953508377,
       0.15000000596046448
     ],
-    "bytes": 1518388
+    "bytes": 3917308
   },
   {
     "product": "Flatwise Tee",
     "variant": "Reference assembly",
     "file": "flatwise-tee.glb",
-    "components": 7,
-    "meshes": 46,
+    "components": 13,
+    "meshes": 34,
     "metreBounds": [
       0.7504000067710876,
       0.4668999910354614,
       0.15000000596046448
     ],
-    "bytes": 2879028
+    "bytes": 6362240
   },
   {
     "product": "Flange End",
     "variant": "Reference assembly",
     "file": "flange-end.glb",
     "components": 3,
-    "meshes": 17,
+    "meshes": 21,
     "metreBounds": [
       0.21279996633529663,
       0.4556235820055008,
       0.3766999989748001
     ],
-    "bytes": 879324
+    "bytes": 1217952
   },
   {
     "product": "End Feed Cable Box",
@@ -127,7 +127,7 @@
       0.7932000011205673,
       0.33839998394250875
     ],
-    "bytes": 959164
+    "bytes": 956712
   },
   {
     "product": "End Feed Cable Box",
@@ -186,26 +186,26 @@
     "variant": "Reference assembly",
     "file": "combination-elbow.glb",
     "components": 5,
-    "meshes": 31,
+    "meshes": 39,
     "metreBounds": [
       0.3702000081539154,
       0.46720000356435776,
       0.46699999272823334
     ],
-    "bytes": 1341924
+    "bytes": 2102192
   },
   {
     "product": "Reducer",
     "variant": "Reference assembly",
     "file": "reducer.glb",
     "components": 9,
-    "meshes": 17,
+    "meshes": 21,
     "metreBounds": [
       0.7703999280929565,
       0.18299999833106995,
       0.14999999850988388
     ],
-    "bytes": 1272168
+    "bytes": 2056840
   },
   {
     "product": "Phase Transposition Unit",
@@ -225,13 +225,13 @@
     "variant": "Reference assembly",
     "file": "expansion.glb",
     "components": 5,
-    "meshes": 33,
+    "meshes": 41,
     "metreBounds": [
       1.1970000267028809,
       0.3131600022315979,
       0.3565799593925476
     ],
-    "bytes": 3375492
+    "bytes": 4250988
   },
   {
     "product": "Tap-Off Unit",
@@ -309,7 +309,7 @@
       0.3699999535456303,
       0.18880001083016554
     ],
-    "bytes": 2529420
+    "bytes": 2529448
   },
   {
     "product": "Wall Flange",
@@ -335,7 +335,7 @@
       0.3699999535456303,
       0.18880001083016554
     ],
-    "bytes": 2529420
+    "bytes": 2529448
   },
   {
     "product": "Indoor Joint Covers",
@@ -361,7 +361,7 @@
       0.6220000088214874,
       0.5
     ],
-    "bytes": 1697092
+    "bytes": 1668160
   },
   {
     "product": "Connected System Animation",

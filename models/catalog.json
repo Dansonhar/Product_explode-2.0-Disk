@@ -16,7 +16,7 @@
         "blend": "feeder.blend",
         "photo": "144637.jpg",
         "render": "feeder.png",
-        "revision": "de101f528275",
+        "revision": "0a0bf2cece30",
         "factoryOnly": true
       }
     ],
@@ -64,7 +64,7 @@
         "blend": "plug-in-feeder.blend",
         "photo": "144637.jpg",
         "render": "plug-in-feeder.png",
-        "revision": "bb19ff759cb8",
+        "revision": "c396b0ceefad",
         "factoryOnly": true
       }
     ],
@@ -95,7 +95,7 @@
         "blend": "edgewise-elbow.blend",
         "photo": "145020.jpg",
         "render": "edgewise-elbow.png",
-        "revision": "c7a3b86fecb0",
+        "revision": "ed54947647f9",
         "factoryOnly": true
       }
     ],
@@ -134,7 +134,7 @@
         "blend": "edgewise-offset.blend",
         "photo": "145053.jpg",
         "render": "edgewise-offset.png",
-        "revision": "290bcec97a7b",
+        "revision": "a95b5ed513af",
         "factoryOnly": true
       }
     ],
@@ -174,7 +174,7 @@
         "blend": "edgewise-tee.blend",
         "photo": "145024.jpg",
         "render": "edgewise-tee.png",
-        "revision": "5ad131f4468b",
+        "revision": "06d2b197e48c",
         "factoryOnly": true
       }
     ],
@@ -221,7 +221,7 @@
         "blend": "flatwise-elbow.blend",
         "photo": "144835.jpg",
         "render": "flatwise-elbow.png",
-        "revision": "6c0411e18e68",
+        "revision": "6c5dc4d0e02a",
         "factoryOnly": true
       }
     ],
@@ -260,7 +260,7 @@
         "blend": "flatwise-offset.blend",
         "photo": "144845.jpg",
         "render": "flatwise-offset.png",
-        "revision": "91c7b4b00f4b",
+        "revision": "dd177ce190c2",
         "factoryOnly": true
       }
     ],
@@ -299,7 +299,7 @@
         "blend": "flatwise-tee.blend",
         "photo": "144849.jpg",
         "render": "flatwise-tee.png",
-        "revision": "3270d8765035",
+        "revision": "e5fd984f7350",
         "factoryOnly": true
       }
     ],
@@ -339,7 +339,7 @@
         "blend": "flange-end.blend",
         "photo": "144740.jpg",
         "render": "flange-end.png",
-        "revision": "2cd0eab7e7c2",
+        "revision": "f6496ef9ef5e",
         "factoryOnly": true
       }
     ],
@@ -383,7 +383,7 @@
         "blend": "end-feed-box.blend",
         "photo": "144825.jpg",
         "render": "end-feed-box.png",
-        "revision": "d974289b553a",
+        "revision": "10deb230958f",
         "factoryOnly": true
       },
       {
@@ -473,7 +473,7 @@
         "blend": "combination-elbow.blend",
         "photo": "144930.jpg",
         "render": "combination-elbow.png",
-        "revision": "2fa89a08426f",
+        "revision": "18b5643570a5",
         "factoryOnly": true
       }
     ],
@@ -516,7 +516,7 @@
         "blend": "reducer.blend",
         "photo": "145120.jpg",
         "render": "reducer.png",
-        "revision": "1c3ae04e081a",
+        "revision": "1b2cba118718",
         "factoryOnly": true
       }
     ],
@@ -608,7 +608,7 @@
         "blend": "expansion.blend",
         "photo": "145132.jpg",
         "render": "expansion.png",
-        "revision": "6ab7efe24f5c",
+        "revision": "141fe4c0c4cd",
         "factoryOnly": true
       }
     ],
@@ -782,7 +782,7 @@
         "blend": "joint.blend",
         "photo": "144436.jpg",
         "render": "joint.png",
-        "revision": "2e3fb3a5647f",
+        "revision": "e229c039efe8",
         "factoryOnly": true
       }
     ],
@@ -844,7 +844,7 @@
         "blend": "indoor-joint.blend",
         "photo": "144538.jpg",
         "render": "indoor-joint.png",
-        "revision": "d46e4c74c2ed",
+        "revision": "26f3a4066787",
         "factoryOnly": true
       },
       {
@@ -885,7 +885,7 @@
         "blend": "outdoor-cover.blend",
         "photo": "144553.jpg",
         "render": "outdoor-cover.png",
-        "revision": "51afe0392530",
+        "revision": "448d585a21ae",
         "factoryOnly": true
       }
     ],
